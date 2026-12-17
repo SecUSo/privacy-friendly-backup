@@ -89,6 +89,7 @@
     <string name="dialog_data_export_start_confirm">Oui</string>
     <string name="dialog_data_export_start_cancel">Non</string>
     <string name="dialog_data_export_start_title">Exporter la sauvegarde</string>
+    <!--suppress ImpliedQuantity-->
     <plurals name="dialog_data_export_start_message">
         <item quantity="one">Voulez-vous exporter la sauvegarde sélectionnée ?</item>
         <item quantity="many">Voulez-vous exporter les %1$d sauvegardes sélectionnées ?</item>
